@@ -31,6 +31,6 @@ function buildScoreWorkbook(){
       scores.forEach((value,index)=>{if(value==='—'){const cell=row.getCell(index+4);cell.fill={type:'pattern',pattern:'solid',fgColor:{argb:'FFEDEFF2'}};cell.font={name:'Calibri',size:11,color:{argb:'FF68768A'}}}});
     }
   }
-  rowNumber++;const note=sheet.getRow(rowNumber);note.getCell(1).value=lang==='th'?'หมายเหตุ: — = ไม่มีสิทธิ์ประเมิน; ช่องว่าง = ยังไม่ประเมิน; คะแนนและรางวัลอาจเป็นผลเบื้องต้นหากประเมินยังไม่ครบ':'Note: — = not eligible; blank = not scored; results may be preliminary until all eligible judges score.';note.getCell(1).font={name:'Calibri',size:10,italic:true,color:{argb:'FF4F5F76'}};note.getCell(1).alignment={vertical:'middle',wrapText:true};sheet.mergeCells(rowNumber,1,rowNumber,last);note.height=32;
+  rowNumber++;const note=sheet.getRow(rowNumber);note.getCell(1).value=lang==='th'?'หมายเหตุ: — = ไม่มีสิทธิ์ประเมิน; ช่องว่าง = ยังไม่ประเมิน; ผลอาจเป็นผลเบื้องต้นหากประเมินยังไม่ครบ; คะแนนเฉลี่ยแสดง 2 ตำแหน่ง ระดับรางวัลใช้คะแนนจริงก่อนปัดเศษ':'Note: — = not eligible; blank = not scored; results may be preliminary until all eligible judges score. Averages are displayed to two decimal places; awards use the unrounded average.';note.getCell(1).font={name:'Calibri',size:10,italic:true,color:{argb:'FF4F5F76'}};note.getCell(1).alignment={vertical:'middle',wrapText:true};sheet.mergeCells(rowNumber,1,rowNumber,last);note.height=40;
   return workbook;
 }
