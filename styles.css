@@ -185,6 +185,6 @@ body:has(#app:not([hidden])) main{padding-top:28px}
 @media(max-width:600px){.score-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.score-popup .criterion{padding:12px}.score-popup .swal2-title{font-size:1.2rem!important}.score-summary{padding:13px}.score-summary strong{font-size:1.5rem}}
 @media(max-width:360px){.score-grid{grid-template-columns:1fr}}
 @media(max-width:600px){body:has(#app:not([hidden])) .header-inner{flex-wrap:wrap}body:has(#app:not([hidden])) .controls{width:100%;display:flex;justify-content:flex-end;flex-wrap:wrap}body:has(#app:not([hidden])) .controls button{min-height:44px}body:has(#app:not([hidden])) .controls select{min-height:44px}}
-.badge.badge--restricted{color:#48566b;background:#e9edf2}
+.badge.badge--restricted{color:#9b2226;background:#fde8e8}
 .badge.badge--pending{color:#815000;background:#fff1d6}
 .badge.badge--complete{color:#126042;background:#e1f4e9}
