@@ -1,0 +1,298 @@
+{
+  "teams": [
+    {
+      "id": "T01",
+      "no": 1,
+      "name": "Change of supplier of compacting lubricant  zinc stearate",
+      "department": "Design",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T02",
+      "no": 2,
+      "name": "CHP Lean Inspection",
+      "department": "PD CHP",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T03",
+      "no": 3,
+      "name": "Customized Cutting Tool for Cost Reduction & Zero CAPEX G1717 & G1718 Machining Improvement",
+      "department": "PD G1P",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T04",
+      "no": 4,
+      "name": "Sintering Kwh-Kg improve",
+      "department": "PD G1P",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T05",
+      "no": 5,
+      "name": "Reduce NG In -house machining part",
+      "department": "PD G1P",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T06",
+      "no": 6,
+      "name": "Powder loss & Green scrap improvement",
+      "department": "PD G1P",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T07",
+      "no": 7,
+      "name": "Plastic Bag Size Optimization for Valve Guide & G1101 Packing Process",
+      "department": "PD G1P",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T08",
+      "no": 8,
+      "name": "Q-Project improvement activity",
+      "department": "PE CHP",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T09",
+      "no": 9,
+      "name": "Change Material Graphite (SW1651)",
+      "department": "PE CHP",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T10",
+      "no": 10,
+      "name": "Improvement OD Over spec F.1434",
+      "department": "PE G1P",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T11",
+      "no": 11,
+      "name": "Sorting cost reduction by improvement quality",
+      "department": "QA CHP",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T12",
+      "no": 12,
+      "name": "อบรมดับเพลิงขั้นต้น3 สาขาG1P,G1B&CHP",
+      "department": "SHE G1P",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T13",
+      "no": 13,
+      "name": "Cost avoidance",
+      "department": "Pur",
+      "category": "ลดค่าใช้จ่าย (Value Engineering)"
+    },
+    {
+      "id": "T14",
+      "no": 14,
+      "name": "Physical Inventory Every Month Next Time",
+      "department": "A/C",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T15",
+      "no": 15,
+      "name": "Digital Transformation Begins with People",
+      "department": "HR",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T16",
+      "no": 16,
+      "name": "Interpreter Connect Booking System",
+      "department": "HR",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T17",
+      "no": 17,
+      "name": "Compare Inventory check",
+      "department": "PC G1P",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T18",
+      "no": 18,
+      "name": "Reduce Packaging Material Cost",
+      "department": "PC G1P",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T19",
+      "no": 19,
+      "name": "Transportation Cost Reduction through Direct Support Model",
+      "department": "PC G1P",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T20",
+      "no": 20,
+      "name": "Training 4 Levels การประเมินทักษะ 4 ระดับ",
+      "department": "PC CHP",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T21",
+      "no": 21,
+      "name": "Cover Rack for BKK import parts",
+      "department": "PC CHP",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T22",
+      "no": 22,
+      "name": "Inventory Data Check for Production Control",
+      "department": "PC CHP",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T23",
+      "no": 23,
+      "name": "CHP Sorting Defect catchers",
+      "department": "PD CHP",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T24",
+      "no": 24,
+      "name": "Customer Happy Happy Happy",
+      "department": "QA CHP",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T25",
+      "no": 25,
+      "name": "Safety To School",
+      "department": "SHE G1P",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T26",
+      "no": 26,
+      "name": "Reduce mold dimension non-conformance (NG) issues resulting from refacing in the EDM process",
+      "department": "Tooling CHP",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T27",
+      "no": 27,
+      "name": "Smart tooling management RMT",
+      "department": "Tooling CHP",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T28",
+      "no": 28,
+      "name": "Reduce cost tooling expense RMT",
+      "department": "Tooling G1P",
+      "category": "ปฏิรูปธุรกิจ ( Business reform)"
+    },
+    {
+      "id": "T29",
+      "no": 29,
+      "name": "RMT Safety & Environment Application",
+      "department": "SHE CHP",
+      "category": "เทคโนโลยี (Technology)"
+    }
+  ],
+  "judges": [
+    {
+      "username": "Somjate",
+      "name": "Mr. Somjate Taecharoen",
+      "department": "PE CHP, PE G1P, Tooling CHP, Tooling G1P",
+      "role": "judge"
+    },
+    {
+      "username": "Padung",
+      "name": "Mr. Padung Ongtua",
+      "department": "Design",
+      "role": "judge"
+    },
+    {
+      "username": "Ouearee",
+      "name": "Ms. Ouearee Kriengkraipetch",
+      "department": "PC CHP, PC G1P",
+      "role": "judge"
+    },
+    {
+      "username": "Vathas",
+      "name": "Mr. Vathas Athilap",
+      "department": "PD CHP, PD G1P",
+      "role": "judge"
+    },
+    {
+      "username": "Adisorn",
+      "name": "Mr. Adisorn Dodnu",
+      "department": "MT",
+      "role": "judge"
+    },
+    {
+      "username": "Patompong",
+      "name": "Mr. Patompong Kanta",
+      "department": "QA CHP, QA G1P",
+      "role": "judge"
+    },
+    {
+      "username": "Suppasit",
+      "name": "Mr. Suppasit Rattana",
+      "department": "SHE CHP, SHE G1P",
+      "role": "judge"
+    },
+    {
+      "username": "Janyaporn",
+      "name": "Mrs. Janyaporn Singkanya",
+      "department": "Pur",
+      "role": "judge"
+    },
+    {
+      "username": "Sairung",
+      "name": "Ms. Sairung Limsamutchaikul",
+      "department": "A/C",
+      "role": "judge"
+    },
+    {
+      "username": "Suwatn",
+      "name": "Mr. Suwatn Tongkongmai",
+      "department": "IT",
+      "role": "judge"
+    },
+    {
+      "username": "Mali",
+      "name": "Ms. Mali Borisut",
+      "department": "HR",
+      "role": "judge"
+    }
+  ],
+  "criteria": {
+    "ลดค่าใช้จ่าย (Value Engineering)": [
+      "ความคิดริเริ่ม",
+      "มาตรฐานการลดค่าใช้จ่ายVE",
+      "การนำไปประยุกต์ใช้",
+      "อัตราส่วนVE",
+      "ประสิทธิผลในการลงทุน"
+    ],
+    "ปฏิรูปธุรกิจ ( Business reform)": [
+      "ความคิดริเริ่ม",
+      "มาตรฐานการปฏิรูปธุรกิจ",
+      "การนำไปประยุกต์ใช้",
+      "ผลลัพธ์เชิงคุณภาพ",
+      "ผลลัพธ์เชิงปริมาณ"
+    ],
+    "เทคโนโลยี (Technology)": [
+      "ความคิดริเริ่ม",
+      "มาตรฐานทางด้านเทคโนโลยี",
+      "การนำไปประยุกต์ใช้",
+      "อัตราส่วนกำไร",
+      "ประสิทธิผลในการลงทุน"
+    ]
+  }
+}
